@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+raw_weather_data.json
+cleaned_weather.csv
